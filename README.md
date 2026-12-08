@@ -4,7 +4,7 @@
 
 *Building scalable systems — from pixel to pipeline*
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=React+%26+Next.js+Developer;Node.js+%2C+NestJS+%26+Spring+Boot+Backend+Engineer;Docker+%7C+Kubernetes+%7C+Traefik+%7C+CI%2FCD;AWS+%7C+VPS+%7C+Cloudflare+%7C+Web+Analytics;REST+API+Design+%26+Deployment)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=React+%26+Next.js+Developer;Node.js+%2C+NestJS+%26+Spring+Boot+Backend+Engineer;Docker+%7C+Kubernetes+%7C+Traefik+%7C+CI%2FCD;AI-Assisted+Development+%7C+Code+Review+%26+Quality;AWS+%7C+VPS+%7C+Cloudflare+%7C+Web+Analytics;REST+API+Design+%26+Deployment)](https://git.io/typing-svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sajitha-geevinda-586372245)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sajitha00)
@@ -23,6 +23,7 @@
 - 🚦 &nbsp; Routing and securing traffic with **Traefik**, **Nginx** & **Cloudflare**
 - ☁️ &nbsp; Deploying on **AWS** and self-managed **VPS** environments (OVHcloud, Hostinger, Oracle Cloud)
 - 📈 &nbsp; Tracking product health with **web analytics**, **monitoring dashboards** & **alerting**
+- 🤖 &nbsp; Accelerating delivery with **AI-assisted development** (Claude, GitHub Copilot) backed by rigorous **code review & quality gates**
 - 🌱 &nbsp; Deepening expertise in **advanced TypeScript, system design & platform engineering**
 - 👯 &nbsp; Open to collaborate on **Flutter, MERN, and full-stack web projects**
 - 📫 &nbsp; Reach me at **sajithageevinda.sd@gmail.com**
@@ -87,6 +88,19 @@
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 
+### 🤖 AI-Assisted Development
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-191919?style=for-the-badge&logo=anthropic&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+
+### 🔍 Code Review & Quality
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqubeserver&logoColor=white)
+![CodeRabbit](https://img.shields.io/badge/CodeRabbit-FF570A?style=for-the-badge&logo=coderabbit&logoColor=white)
+![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
+![Prettier](https://img.shields.io/badge/Prettier-F7B93E?style=for-the-badge&logo=prettier&logoColor=black)
+![Snyk](https://img.shields.io/badge/Snyk-4C4A73?style=for-the-badge&logo=snyk&logoColor=white)
+![Dependabot](https://img.shields.io/badge/Dependabot-025E8C?style=for-the-badge&logo=dependabot&logoColor=white)
+
 ### 🎨 Tools & Design
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
@@ -98,7 +112,8 @@
 
 ```mermaid
 flowchart LR
-    A[💻 Code<br/>Next.js · NestJS · Spring Boot] --> B[🔁 CI/CD<br/>GitHub Actions · Jenkins]
+    A[💻 Code<br/>Next.js · NestJS · Spring Boot<br/>+ Claude · Copilot] --> R[🔍 Code Review<br/>PR Review · SonarQube · Snyk]
+    R --> B[🔁 CI/CD<br/>GitHub Actions · Jenkins]
     B --> C[🐳 Docker Image<br/>Registry]
     C --> D[☸️ Kubernetes / Docker Hosts]
     D --> E[🚦 Traefik · Nginx<br/>Ingress & TLS]
@@ -117,6 +132,8 @@ flowchart LR
 | **Traffic & Edge** | Traefik / Nginx reverse proxies, automatic SSL, Cloudflare DNS & security rules |
 | **AWS Cloud** | EC2, S3, CloudFront, CloudWatch dashboards, alarms & server monitoring |
 | **CI/CD Automation** | Automated build, test and deploy pipelines with GitHub Actions & Jenkins |
+| **AI-Assisted Engineering** | Claude and GitHub Copilot for coding, refactoring, debugging, tests and documentation |
+| **Code Review & Quality** | Pull-request reviews, linting & formatting, static analysis and dependency / vulnerability scanning |
 | **Web Analytics** | Traffic, behaviour and performance insights to drive product decisions |
 
 ---
